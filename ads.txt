@@ -1,1 +1,2 @@
 # AdSense is not configured. Add an authorized publisher entry only after approval.
+google.com, pub-2058611400988892, DIRECT, f08c47fec0942fa0
